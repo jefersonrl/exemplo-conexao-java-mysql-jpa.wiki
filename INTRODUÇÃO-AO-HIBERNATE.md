@@ -3,6 +3,9 @@
 Realizando o clone do repositório **jefersonrl/exemplo-conexao-java-mysql-jpa**
 
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/1.png"/>
+
+Clonando o repositório que contém apenas o README **jefersonrl/exemplo-conexao-java-mysql-jpa**
+
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/2.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/3.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/4.png"/>
