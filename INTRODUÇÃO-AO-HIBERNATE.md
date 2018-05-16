@@ -1,17 +1,19 @@
 ### Introdução ao GitHub
 
-Realizando o clone do repositório **jefersonrl/exemplo-conexao-java-mysql-jpa**<br>
+<br>Realizando o clone do repositório **jefersonrl/exemplo-conexao-java-mysql-jpa**<br>
 
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/1.png"/>
 
-Clonando o repositório que contém apenas o README **jefersonrl/exemplo-conexao-java-mysql-jpa**<br>
+<br>Clonando o repositório que contém apenas o README **jefersonrl/exemplo-conexao-java-mysql-jpa**<br>
 
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/2.png"/>
 
-Acessando o repositório clonado<br>
+<br>Acessando o repositório clonado<br>
 
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/3.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/4.png"/>
+
+<br>iniciando um projeto MAVEN<br>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/5.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/6.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/7.png"/>
