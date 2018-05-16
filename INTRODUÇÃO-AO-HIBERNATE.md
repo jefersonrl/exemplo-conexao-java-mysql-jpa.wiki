@@ -1,4 +1,4 @@
-**INTRODUÇÃO AO HIBERNATE**<br><br>
+# Començando com o GitHub
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/1.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/2.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/3.png"/>
