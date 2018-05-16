@@ -1,4 +1,4 @@
-# Introdução ao GitHub
+### Introdução ao GitHub
 
 Realizando o clone do repositório **jefersonrl/exemplo-conexao-java-mysql-jpa**
 
