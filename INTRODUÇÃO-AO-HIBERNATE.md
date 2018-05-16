@@ -14,13 +14,19 @@
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/4.png"/>
 
 <br>iniciando um projeto MAVEN<br>
+
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/5.png"/>
+
+
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/6.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/7.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/8.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/9.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/10.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/11.png"/>
+
+<br>Importando o projeto do MAVEN para a IDE Eclipse<br>
+
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/12.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/13.png"/>
 <img src="https://github.com/jefersonrl/exemplo-conexao-java-mysql-jpa/blob/master/img/14.png"/>
